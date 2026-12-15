@@ -1,5 +1,7 @@
 # whoami.koplugin
 
+[![Release](https://github.com/ko-toolbox/whoami.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/whoami.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/whoami.koplugin?label=version)](https://github.com/ko-toolbox/whoami.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Who Am I?** (FR *Qui suis-je ?*) — a forehead guessing party game for
 [KOReader](https://github.com/koreader/koreader). Hold the reader screen-out,
 the others give clues, guess as many cards as you can before the time runs out.
